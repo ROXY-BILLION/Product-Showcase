@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.products-container{
+    margin-top: 80px;
+}
+
+.product-card{
+    width: 280px;
+    background-color: white;
+    display: inline-block;
+    padding: 20px;
+    margin: 15px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.product-card span{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+}
+
+.product-card img{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.product-card h2{
+    margin-bottom: 10px;
+}
+
+.product-card p{
+    margin-bottom: 20px;
+}
+
+.product-card button{
+    padding: 12px 20px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+
